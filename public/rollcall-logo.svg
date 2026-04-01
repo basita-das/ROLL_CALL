@@ -1,0 +1,9 @@
+<!-- ROLL CALL  original mark: clipboard + check on black (yellow #eab308) -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+  <rect width="64" height="64" rx="14" fill="#0a0a0a"/>
+  <rect x="10" y="8" width="44" height="52" rx="4" stroke="#eab308" stroke-width="2.5" fill="#0c0c0c"/>
+  <path d="M22 14h20v4H22v-4z" fill="#eab308" opacity=".35"/>
+  <path d="M26 24h12v2H26v-2zm0 6h12v2H26v-2zm0 6h8v2h-8v-2z" fill="#eab308" opacity=".5"/>
+  <circle cx="44" cy="42" r="10" fill="#eab308"/>
+  <path d="M39.5 42l2.5 2.5 5-5" stroke="#0a0a0a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
